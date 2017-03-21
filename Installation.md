@@ -6,11 +6,12 @@ These are the recommended instructions on how to your Magento 2 instance to sync
 
 You need to install this extension using Composer.
 
+    cd /path/to/magento2/
     composer require thaiphan/magento2-s3
 
 You then need to register the module as enabled in Magento 2.
 
-    php /path/to/magento2/bin/magento module:enable Thai_S3
+    php bin/magento module:enable Thai_S3
 
 # Configuration
 
