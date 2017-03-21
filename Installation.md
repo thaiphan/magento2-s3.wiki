@@ -30,4 +30,4 @@ You then need to register the module as enabled in Magento 2.
 
 ## Step 3: Enable S3 integration for your Magento instance
 
-    php bin/magento s3:storage:enable --yes
+    php bin/magento s3:storage:enable
