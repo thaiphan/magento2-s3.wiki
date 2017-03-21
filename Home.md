@@ -1,0 +1,1 @@
+Thai's S3 extension for Magento 2 allows retailers to upload their catalogue and WYSIWYG media assets (such as images and videos) straight to Amazon S3.
