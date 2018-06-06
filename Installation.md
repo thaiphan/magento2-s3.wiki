@@ -32,7 +32,7 @@ You then need to register the module as enabled in Magento 2.
 
     php bin/magento s3:storage:enable
 
-## Step 4: Add base URL
+## Step 4: Add base URL (optional)
 go to `Stores > Configuration > Catalog > Web > Base URLs > Base URL for User Media Files` and add your S3 url, e.g. `https://s3.eu-central-1.amazonaws.com/bucket-name/`. Note the trailing `/`! 
 
 Repeat this step for `Stores > Configuration > Catalog > Web > Base URLs (Secure) > Secure Base URL for User Media Files`
