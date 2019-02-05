@@ -8,7 +8,7 @@ These are the recommended instructions on how to your Magento 2 instance to sync
 
 # Installation
 
-You need to install this extension using Composer.
+You need to install this extension using [Composer](https://getcomposer.org/).
 
     cd /path/to/magento2/
     composer require thaiphan/magento2-s3
