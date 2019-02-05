@@ -6,4 +6,4 @@ I occasionally check out the [issues list](https://github.com/thaiphan/magento2-
 
 ## Send a support email
 
-If you need assistance with setting up my extension, feel free to send us a support email at thai@outlook.com.
+If you need assistance with setting up my extension, feel free to send me a support email at thai@outlook.com.
