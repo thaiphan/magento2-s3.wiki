@@ -4,6 +4,7 @@ These are the recommended instructions on how to your Magento 2 instance to sync
 
 * Please back up your media files before installing this extension! You never know what might happen!
 * Please use this extension in a test environment before you deploy to production.
+* I don't recommend using the Magento admin panel to sync your media. If you have lots of images, it might time out and you'll end up in a broken state.
 
 # Installation
 
