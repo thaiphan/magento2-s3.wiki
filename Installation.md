@@ -1,6 +1,9 @@
 These are the recommended instructions on how to your Magento 2 instance to sync images to S3 using my extension.
 
-**Note:** Please make sure to back up your media files before you run these instructions! You never know what might happen!
+# Warnings
+
+* Please back up your media files before installing this extension! You never know what might happen!
+* Please use this extension in a test environment before you deploy to production.
 
 # Installation
 
