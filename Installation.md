@@ -24,6 +24,32 @@ You then need to register the module as enabled in Magento 2.
         --bucket=XXXXXXX \
         --region=XXXXXXX
 
+### Supported Regions
+
+Please use one of the values on the left column of the below table for the `--region` flag. Please do not use the values on the right column of the below table or else the extension will not work.
+
+|Region (use these values)|Description (don't use these values)|
+|---|---|
+|ap-northeast-1|Asia Pacific (Tokyo)|
+|ap-northeast-2|Asia Pacific (Seoul)|
+|ap-south-1|Asia Pacific (Mumbai)|
+|ap-southeast-1|Asia Pacific (Singapore)|
+|ap-southeast-2|Asia Pacific (Sydney)|
+|ca-central-1|Canada (Central)|
+|cn-north-1|China (Beijing)|
+|cn-northwest-1|China (Ningxia)|
+|eu-central-1|EU (Frankfurt)|
+|eu-west-1|EU (Ireland)|
+|eu-west-2|EU (London)|
+|eu-west-3|EU (Paris)|
+|sa-east-1|South America (Sao Paulo)|
+|us-east-1|US East (N. Virginia)|
+|us-east-2|US East (Ohio)|
+|us-west-1|US West (N. California)|
+|us-west-2|US West (Oregon)|
+
+Feel free to make a pull request to add [new regions](https://github.com/thaiphan/magento2-s3/blob/master/Helper/S3.php#L29) to this extension.
+
 ## Step 2: Upload all pre-existing images to your S3 bucket
 
     php bin/magento s3:storage:export
